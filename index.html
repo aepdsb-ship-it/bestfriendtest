@@ -1,0 +1,870 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Best Friend Quiz Questions to Ask: Funny Questions for Your BFF</title>
+<meta name="description" content="Discover funny, tricky and personal best friend quiz questions to ask. Challenge your friends with hilarious questions and find out who knows you best.">
+
+<style>
+:root {
+  --ink: #29203e;
+  --pink: #ff639d;
+  --purple: #9564e8;
+  --yellow: #ffda83;
+  --mint: #a6ead9;
+  --muted: #71677e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff9fc;
+  color: var(--ink);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg,#ff639d,#a16bff,#ffd16d);
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* Floating emoji atmosphere */
+
+.emoji-world {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.emoji {
+  position: absolute;
+  bottom: -75px;
+  font-size: 27px;
+  opacity: 0;
+  animation: floatUp 19s linear infinite;
+}
+
+.emoji:nth-child(1) { left: 5%; animation-delay: 0s; }
+.emoji:nth-child(2) { left: 19%; animation-delay: 5s; }
+.emoji:nth-child(3) { left: 34%; animation-delay: 2s; }
+.emoji:nth-child(4) { left: 49%; animation-delay: 8s; }
+.emoji:nth-child(5) { left: 65%; animation-delay: 3s; }
+.emoji:nth-child(6) { left: 80%; animation-delay: 7s; }
+.emoji:nth-child(7) { left: 94%; animation-delay: 1s; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(-15deg); opacity: 0; }
+  15% { opacity: .75; }
+  85% { opacity: .65; }
+  100% { transform: translateY(-112vh) rotate(25deg); opacity: 0; }
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  padding: 105px 0 95px;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 20%,#ffd0e4,transparent 31%),
+    radial-gradient(circle at 90% 15%,#d8c9ff,transparent 32%),
+    linear-gradient(135deg,#fff0f6,#f2edff 55%,#fff5e8);
+}
+
+.hero::before {
+  content: "💖";
+  position: absolute;
+  top: 35px;
+  left: 8%;
+  font-size: 72px;
+  animation: bob 3s ease-in-out infinite;
+}
+
+.hero::after {
+  content: "🤣";
+  position: absolute;
+  bottom: 25px;
+  right: 9%;
+  font-size: 65px;
+  animation: bob 3.5s ease-in-out infinite reverse;
+}
+
+@keyframes bob {
+  0%,100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-17px) rotate(8deg); }
+}
+
+.pill {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 40px;
+  background: white;
+  color: #d54d8d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 22px;
+  box-shadow: 0 6px 20px #b875a522;
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: auto;
+  font-size: clamp(39px,7vw,76px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  display: inline-block;
+  color: #e94d91;
+  text-shadow: 3px 4px 0 #ffc4da;
+}
+
+.hero p {
+  max-width: 730px;
+  margin: 24px auto 0;
+  color: #6d617a;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 15px 29px;
+  border-radius: 50px;
+  background: linear-gradient(110deg,#ff619a,#9661e8);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 10px 25px #bd6ca844;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-5px) rotate(-1deg);
+  box-shadow: 0 15px 30px #bd6ca866;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.intro {
+  max-width: 900px;
+  padding: 80px 0 55px;
+}
+
+.intro h2,
+.section-title {
+  font-size: clamp(28px,4vw,43px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.intro p,
+.content-section p {
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.intro a {
+  color: #d94387;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Sticky cards */
+
+.story-section {
+  padding: 35px 0 90px;
+}
+
+.story-heading {
+  max-width: 760px;
+  margin-bottom: 45px;
+}
+
+.story-heading p {
+  color: var(--muted);
+  margin-top: 13px;
+}
+
+.sticky-card {
+  position: sticky;
+  top: 85px;
+  min-height: 450px;
+  margin-bottom: 50px;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.8);
+  box-shadow: 0 24px 65px rgba(65,43,92,.13);
+}
+
+.card-inner {
+  min-height: 450px;
+  padding: clamp(28px,5vw,58px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform-origin: top center;
+  will-change: transform;
+}
+
+.card-one .card-inner {
+  background: linear-gradient(135deg,#ffd0e1,#ffebf3);
+}
+
+.card-two .card-inner {
+  background: linear-gradient(135deg,#d7c8ff,#f0eaff);
+}
+
+.card-three .card-inner {
+  background: linear-gradient(135deg,#ffe2a6,#fff2d4);
+}
+
+.card-four .card-inner {
+  background: linear-gradient(135deg,#b8eadc,#e1f8ef);
+}
+
+.card-five .card-inner {
+  background: linear-gradient(135deg,#ffc8b9,#ffe8dd);
+}
+
+.card-six .card-inner {
+  background: linear-gradient(135deg,#c9dcff,#e9efff);
+}
+
+.card-icon {
+  font-size: 46px;
+  margin-bottom: 15px;
+  animation: wiggle 3s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%,100% { transform: rotate(-6deg); }
+  50% { transform: rotate(7deg) translateY(-7px); }
+}
+
+.card-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #91457f;
+  margin-bottom: 15px;
+}
+
+.card-inner h2 {
+  max-width: 760px;
+  font-size: clamp(29px,4vw,43px);
+  line-height: 1.17;
+  margin-bottom: 20px;
+}
+
+.card-inner p {
+  max-width: 790px;
+  color: #5f536b;
+  margin-bottom: 14px;
+}
+
+.question-list {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 11px;
+  max-width: 800px;
+  margin-top: 16px;
+}
+
+.question {
+  padding: 13px 15px;
+  border-radius: 13px;
+  background: rgba(255,255,255,.58);
+  border: 1px solid rgba(255,255,255,.7);
+  color: #594b65;
+  font-size: 14px;
+}
+
+.question strong {
+  display: block;
+  color: #964781;
+  margin-bottom: 3px;
+}
+
+.content-section {
+  padding: 65px 0;
+}
+
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+  margin-top: 30px;
+}
+
+.question-card {
+  background: white;
+  padding: 23px;
+  border: 1px solid #f0dce9;
+  border-radius: 19px;
+  box-shadow: 0 9px 27px rgba(90,55,100,.05);
+  transition: .3s;
+}
+
+.question-card:hover {
+  transform: translateY(-7px) rotate(-.5deg);
+  box-shadow: 0 15px 35px rgba(90,55,100,.12);
+}
+
+.question-card .icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.question-card h3 {
+  font-size: 18px;
+  color: #9a4a91;
+  margin-bottom: 8px;
+}
+
+.question-card p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.promo {
+  margin: 55px 0;
+  padding: 42px 25px;
+  border-radius: 25px;
+  text-align: center;
+  background: linear-gradient(120deg,#ffe1ec,#e7dcff);
+}
+
+.promo h2 {
+  font-size: clamp(28px,4vw,40px);
+}
+
+.promo p {
+  max-width: 730px;
+  margin: 12px auto;
+  color: var(--muted);
+}
+
+.faq {
+  max-width: 900px;
+  margin-top: 30px;
+}
+
+details {
+  background: white;
+  padding: 19px 22px;
+  border: 1px solid #efdeeb;
+  border-radius: 13px;
+  margin-bottom: 12px;
+}
+
+summary {
+  color: #79447f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details p {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.final-cta {
+  text-align: center;
+  padding: 75px 25px;
+  margin: 70px auto 85px;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 10% 15%,#ffcbdc,transparent 35%),
+    radial-gradient(circle at 90% 85%,#d8c8ff,transparent 35%),
+    #fff0f7;
+  border: 1px solid #f4d8e7;
+}
+
+.final-cta h2 {
+  font-size: clamp(30px,5vw,45px);
+  margin-bottom: 15px;
+}
+
+.final-cta p {
+  max-width: 730px;
+  margin: auto;
+  color: var(--muted);
+}
+
+footer {
+  padding: 27px 15px;
+  text-align: center;
+  color: #89788e;
+  font-size: 13px;
+  background: #fff9fc;
+  border-top: 1px solid #f1dfe9;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:800px) {
+  .question-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:560px) {
+  .hero { padding: 85px 0 75px; }
+  .hero p { font-size: 15px; }
+  .hero::before { font-size: 48px; }
+  .hero::after { font-size: 45px; }
+  .sticky-card { top: 65px; min-height: 500px; }
+  .card-inner { min-height: 500px; padding: 25px 21px; }
+  .card-inner p { font-size: 14px; }
+  .question-list,
+  .question-grid { grid-template-columns: 1fr; }
+  .content-section { padding: 45px 0; }
+  .promo { padding: 30px 20px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<div class="emoji-world" aria-hidden="true">
+  <span class="emoji">💗</span>
+  <span class="emoji">😂</span>
+  <span class="emoji">✨</span>
+  <span class="emoji">🧸</span>
+  <span class="emoji">💕</span>
+  <span class="emoji">😜</span>
+  <span class="emoji">💘</span>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <span class="pill">BESTIE DETECTIVE MODE: ON 🔎</span>
+
+    <h1>
+      How Well Do Your Friends Know You?
+      <span>Let's Find Out! 😂</span>
+    </h1>
+
+    <p>
+      From your favorite snacks to your most embarrassing moments, every best friend has secrets worth testing. Prepare some tricky questions, challenge your crew and discover who has been paying attention.
+    </p>
+
+    <a class="btn" href="https://bestfriendtest.fun/">
+      Start the Friendship Challenge 💖
+    </a>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="intro reveal">
+  <h2>A Good Friendship Quiz Needs More Than Easy Questions 🤭</h2>
+
+  <p>
+    A great friendship challenge should make people laugh, think and occasionally shout, "How could you forget that?" The best questions are a mixture of personal preferences, funny habits, shared memories and unexpected situations that reveal how well friends understand one another.
+  </p>
+
+  <p>
+    If you're collecting <a href="https://bestfriendtest.fun/" target="_blank" rel="noopener noreferrer">best friend quiz questions to ask</a>, turn your ideas into a personalized online challenge. Choose questions about yourself, share the quiz with your friends and compare their answers to discover who knows you best.
+  </p>
+
+  <p>
+    You do not need to make every question difficult. A few easy questions help everyone get started, while surprising details and inside jokes make the experience memorable. The real fun begins when friends confidently choose completely unexpected answers.
+  </p>
+</section>
+
+<section class="story-section">
+
+  <div class="story-heading reveal">
+    <span class="pill">THE ULTIMATE QUESTION COLLECTION 💌</span>
+    <h2 class="section-title">Six Types of Questions Every Best Friend Quiz Should Have</h2>
+    <p>
+      A balanced quiz keeps everyone interested. Use different question styles so your friends have to remember, predict and laugh their way through the challenge.
+    </p>
+  </div>
+
+  <article class="sticky-card card-one">
+    <div class="card-inner">
+      <div class="card-icon">🍕</div>
+      <span class="card-label">ROUND 01 · THE FAVORITE THINGS</span>
+      <h2>Start With the Things Your Bestie Should Definitely Know</h2>
+      <p>
+        These are the warm-up questions. Your closest friends should have a reasonable idea of your favorite food, music, colors and everyday preferences. If they cannot answer these, the competition is already getting interesting.
+      </p>
+      <div class="question-list">
+        <div class="question"><strong>🍔 Food</strong>What is my favorite meal?</div>
+        <div class="question"><strong>🎵 Music</strong>Which genre do I listen to most?</div>
+        <div class="question"><strong>🎨 Color</strong>What is my favorite color?</div>
+        <div class="question"><strong>🎬 Movies</strong>What kind of movies do I enjoy?</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sticky-card card-two">
+    <div class="card-inner">
+      <div class="card-icon">🤣</div>
+      <span class="card-label">ROUND 02 · THE FUNNY HABITS</span>
+      <h2>Let's See Who Notices Your Weirdest Behaviors</h2>
+      <p>
+        Every person has at least one habit that their friends love to make fun of. Maybe you laugh at your own jokes, forget where you put your phone or send voice notes that last longer than a podcast.
+      </p>
+      <p>
+        These questions are perfect for creating unexpected answers and hilarious conversations. Make them personal enough that only people who spend time with you can answer correctly.
+      </p>
+      <div class="question-list">
+        <div class="question"><strong>😴 Sleep</strong>Do I wake up early or sleep late?</div>
+        <div class="question"><strong>📱 Phone</strong>Which app do I open the most?</div>
+        <div class="question"><strong>😂 Humor</strong>What makes me laugh instantly?</div>
+        <div class="question"><strong>🗣️ Talking</strong>What phrase do I repeat often?</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sticky-card card-three">
+    <div class="card-inner">
+      <div class="card-icon">🧠</div>
+      <span class="card-label">ROUND 03 · THE MEMORY CHALLENGE</span>
+      <h2>Time to Bring Up Those Old Stories</h2>
+      <p>
+        The strongest friendship questions often come from real experiences. Think about school days, unforgettable trips, first meetings and those random events that became legendary stories in your group.
+      </p>
+      <p>
+        Ask questions that test whether your friends remember the details. A person might remember the overall story but completely forget what happened next.
+      </p>
+      <div class="question-list">
+        <div class="question"><strong>📸 First Meeting</strong>Where did we meet for the first time?</div>
+        <div class="question"><strong>🎒 School Days</strong>What was my favorite subject?</div>
+        <div class="question"><strong>🚗 Adventures</strong>Which trip do I talk about most?</div>
+        <div class="question"><strong>🤫 Secrets</strong>What funny memory do I never forget?</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sticky-card card-four">
+    <div class="card-inner">
+      <div class="card-icon">🔮</div>
+      <span class="card-label">ROUND 04 · GUESS MY NEXT MOVE</span>
+      <h2>Can Your Friends Predict What You Would Do?</h2>
+      <p>
+        Prediction questions are a fun way to discover how well people understand your personality. Give your friends a situation and let them guess how you would react.
+      </p>
+      <p>
+        Keep the scenarios lighthearted and relatable. Imagine receiving a surprise vacation ticket, finding a mystery box or getting an unexpected day off. Which option would you choose?
+      </p>
+      <div class="question-list">
+        <div class="question"><strong>🌴 Travel</strong>Would I choose a beach or mountain trip?</div>
+        <div class="question"><strong>💸 Money</strong>Would I save or spend a surprise gift?</div>
+        <div class="question"><strong>🎉 Plans</strong>Would I party or stay home?</div>
+        <div class="question"><strong>🎁 Surprise</strong>What gift would make me happiest?</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sticky-card card-five">
+    <div class="card-inner">
+      <div class="card-icon">😈</div>
+      <span class="card-label">ROUND 05 · THE TRICKY QUESTIONS</span>
+      <h2>Make Them Think Twice Before Clicking an Answer</h2>
+      <p>
+        Now introduce questions that are a little more challenging. These should not be impossible, but they should require friends to remember small details that might normally go unnoticed.
+      </p>
+      <p>
+        A good tricky question is specific, personal and clear. Avoid confusing wording. The aim is to test friendship knowledge, not make everyone feel like they are sitting for a complicated examination.
+      </p>
+      <div class="question-list">
+        <div class="question"><strong>🎂 Birthday</strong>What is my birth month?</div>
+        <div class="question"><strong>☕ Routine</strong>What is my usual morning drink?</div>
+        <div class="question"><strong>🎮 Hobbies</strong>Which activity do I enjoy most?</div>
+        <div class="question"><strong>💬 Messages</strong>Do I prefer calls or texting?</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sticky-card card-six">
+    <div class="card-inner">
+      <div class="card-icon">🏆</div>
+      <span class="card-label">ROUND 06 · THE FINAL SCORE</span>
+      <h2>Who Deserves the Best Friend Championship?</h2>
+      <p>
+        The final round is all about putting your questions together and letting everyone participate. Mix easy, funny and difficult questions into one challenge, then share it with your friendship group.
+      </p>
+      <p>
+        Once everyone has answered, compare the scores and celebrate the person who remembered the most. Even the lowest-scoring friend gets another chance in the next quiz.
+      </p>
+      <h3>Official Friendship Court Is Now in Session! ⚖️</h3>
+      <p>
+        Remember, the score is just a game. A great friend is more than someone who remembers your favorite food. Kindness, support and shared experiences matter much more than a perfect quiz result.
+      </p>
+    </div>
+  </article>
+
+</section>
+
+<section class="content-section reveal">
+  <span class="pill">EXTRA QUESTION IDEAS 💡</span>
+  <h2 class="section-title">More Fun Questions to Add to Your Friendship Challenge</h2>
+
+  <p>
+    Need additional ideas? These question prompts can help you build a quiz that feels personal instead of using the same basic questions everyone has seen before.
+  </p>
+
+  <div class="question-grid">
+
+    <div class="question-card">
+      <div class="icon">🐶</div>
+      <h3>Pet Preferences</h3>
+      <p>Would I rather adopt a dog, cat or something unusual?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🎮</div>
+      <h3>Gaming Choices</h3>
+      <p>Which game could keep me entertained for hours?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🍰</div>
+      <h3>Dessert Decisions</h3>
+      <p>Would I choose cake, ice cream or chocolate?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">✈️</div>
+      <h3>Travel Dreams</h3>
+      <p>Which destination would I visit if money were no issue?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">📺</div>
+      <h3>Entertainment</h3>
+      <p>Would I rather watch a comedy, thriller or documentary?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🛍️</div>
+      <h3>Shopping Style</h3>
+      <p>Do I make a shopping list or buy whatever looks interesting?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🌧️</div>
+      <h3>Perfect Weather</h3>
+      <p>Would I choose a sunny afternoon or a rainy evening?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🎤</div>
+      <h3>Karaoke Moment</h3>
+      <p>Which song would I probably sing first?</p>
+    </div>
+
+    <div class="question-card">
+      <div class="icon">🧋</div>
+      <h3>Daily Cravings</h3>
+      <p>What snack or drink do I crave most often?</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="promo reveal">
+  <h2>Got Your Questions Ready? Let the Quiz Begin! 💌</h2>
+  <p>
+    Turn your favorite memories, funny habits and personal preferences into a friendship challenge. Share it with your crew and discover who really knows you.
+  </p>
+  <a class="btn" href="https://bestfriendtest.fun/">
+    Create Your Friendship Quiz 💗
+  </a>
+</section>
+
+<section class="content-section reveal">
+  <span class="pill">QUICK ANSWERS 💬</span>
+  <h2 class="section-title">Frequently Asked Questions About Best Friend Quiz Questions</h2>
+
+  <div class="faq">
+
+    <details>
+      <summary>What are good questions to ask in a best friend quiz?</summary>
+      <p>
+        Good questions cover favorite things, daily habits, hobbies, childhood memories, personality traits and funny situations. A mix of easy and challenging questions keeps the quiz entertaining.
+      </p>
+    </details>
+
+    <details>
+      <summary>How many questions should a friendship quiz have?</summary>
+      <p>
+        There is no fixed number. A short quiz can work well for a quick challenge, while a longer quiz gives friends more opportunities to show what they know. Choose a length that keeps participants interested.
+      </p>
+    </details>
+
+    <details>
+      <summary>Should I use funny or serious questions?</summary>
+      <p>
+        Funny and lighthearted questions are usually a great starting point. You can also include meaningful memories and personal preferences to make the challenge more interesting.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I create a quiz using my own questions?</summary>
+      <p>
+        Yes. A personalized quiz lets you choose questions and correct answers based on your own preferences, experiences and personality.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I share a best friend quiz?</summary>
+      <p>
+        After creating your quiz, copy its shareable link and send it to friends through messaging apps or social media. They can open the link and participate.
+      </p>
+    </details>
+
+    <details>
+      <summary>What makes a friendship quiz more entertaining?</summary>
+      <p>
+        Personal details, inside jokes, unexpected situations and a variety of question styles help make a quiz more memorable. Avoid making every question too obvious.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can a quiz tell me who my real best friend is?</summary>
+      <p>
+        A quiz can show who knows your selected answers best, but it cannot measure loyalty, trust or the true quality of a friendship. Treat the score as entertainment.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+<section class="final-cta reveal">
+  <div class="card-icon">💝</div>
+  <h2>Challenge Your Besties Before They Challenge You!</h2>
+  <p>
+    You have the questions, the memories and the perfect opportunity to start a friendly competition. Create your quiz, send it to your group and find out who has been listening all this time.
+  </p>
+  <a class="btn" href="https://bestfriendtest.fun/">
+    Visit BestFriendTest Fun ✨
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <p>Made for unforgettable memories, ridiculous answers and legendary friendships. 💗</p>
+</footer>
+
+<script>
+const progress = document.getElementById("progress");
+const cards = document.querySelectorAll(".sticky-card");
+let ticking = false;
+
+function updatePage() {
+  const maxScroll =
+    document.documentElement.scrollHeight - window.innerHeight;
+
+  const percent = maxScroll > 0
+    ? (window.scrollY / maxScroll) * 100
+    : 0;
+
+  progress.style.width = percent + "%";
+
+  cards.forEach((card, index) => {
+    const inner = card.querySelector(".card-inner");
+    let totalProgress = 0;
+
+    for (let i = index + 1; i < cards.length; i++) {
+      const nextTop = cards[i].getBoundingClientRect().top;
+      const distance = window.innerHeight * 0.72;
+
+      const incoming = Math.max(
+        0,
+        Math.min(1, (distance - nextTop) / distance)
+      );
+
+      totalProgress += incoming;
+    }
+
+    const scale = Math.max(
+      0.70,
+      1 - totalProgress * 0.065
+    );
+
+    inner.style.transform = `scale(${scale})`;
+  });
+
+  ticking = false;
+}
+
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    requestAnimationFrame(updatePage);
+    ticking = true;
+  }
+}, { passive: true });
+
+window.addEventListener("resize", updatePage);
+updatePage();
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+</script>
+
+</body>
+</html>
